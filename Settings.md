@@ -8,8 +8,16 @@
 | **Lyrics** | Look for `.lrc` and `.srt` files, use embedded lyrics |
 | **Appearance** | Theme (dark, light, system), dynamic system color, accent color, list density, text size, reduce motion |
 | **Keyboard shortcuts** | Change each [shortcut](Keyboard) |
-| **About** | The version and licenses |
+| **About** | The version, the libraries and their licenses, the design inspirations, the data folder and the support information |
 
 Settings apply only inside the player.
 
 Closing the window quits the player and stops the music.
+
+## About
+
+- **Developed with the help of Claude Code:** the card at the top says how the player was made.
+- **Report a problem on GitHub:** the button with the bug opens the [issues](https://github.com/francisceioseph/psito-player/issues) in the browser.
+- **Design inspiration:** [Spotify Redesign](https://www.figma.com/community/file/1376999463181735262/spotify-redesign) and [Apple Music Redesign](https://www.figma.com/community/file/1622299389536274468), by Juxtopposed, on Figma.
+- **Licenses:** each library with its license, then **Full license texts** for the complete texts.
+- **Support:** open the data folder, or copy the information that helps with a problem report.

@@ -8,8 +8,16 @@
 | **Letras** | Procurar arquivos `.lrc` e `.srt`, usar letras embutidas |
 | **Aparência** | Tema (escuro, claro, sistema), cor dinâmica do sistema, cor de destaque, densidade das listas, tamanho do texto, reduzir animações |
 | **Atalhos de teclado** | Muda cada [atalho](Teclado) |
-| **Sobre** | A versão e as licenças |
+| **Sobre** | A versão, as bibliotecas e as licenças delas, as inspirações do design, a pasta de dados e as informações para suporte |
 
 Os ajustes valem só dentro do player.
 
 Fechar a janela encerra o player e para a música.
+
+## Sobre
+
+- **Desenvolvido com o auxílio do Claude Code:** o cartão no alto diz como o player foi feito.
+- **Relatar um problema no GitHub:** o botão com o bug abre as [issues](https://github.com/francisceioseph/psito-player/issues) no navegador.
+- **Inspiração do design:** [Spotify Redesign](https://www.figma.com/community/file/1376999463181735262/spotify-redesign) e [Apple Music Redesign](https://www.figma.com/community/file/1622299389536274468), de Juxtopposed, no Figma.
+- **Licenças:** cada biblioteca com a licença dela e, depois, os **Textos completos das licenças**.
+- **Suporte:** abrir a pasta de dados ou copiar as informações que ajudam a relatar um problema.
