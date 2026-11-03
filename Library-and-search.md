@@ -6,6 +6,8 @@
 
 The search button on album, artist and playlist pages looks only in that list.
 
+**Skip in lists**, in a song's menu, leaves it out when a list plays, on shuffle and in mixes. It still appears, with a mark, and plays if you click it. In **Songs**, the **Skipped** filter shows the marked ones, and **Duplicates** groups songs with the same title and artist and nearly the same length: a live version, with another length, stays out.
+
 ## Pins
 
 **Pin**, in the menu of an album, artist or playlist, brings it to the top of Home and Library.

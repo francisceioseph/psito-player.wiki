@@ -6,6 +6,8 @@
 
 O botão de busca nas páginas de álbum, artista e playlist procura só naquela lista.
 
+**Pular nas listas**, no menu de uma música, deixa ela de fora quando uma lista toca, no aleatório e nos mixes. Ela continua aparecendo, com um sinal, e toca se você clicar nela. Em **Músicas**, o filtro **Puladas** mostra as marcadas, e o **Duplicadas** junta as que têm o mesmo título e artista com a duração quase igual: uma versão ao vivo, com outra duração, fica de fora.
+
 ## Fixados
 
 **Fixar**, no menu de um álbum, artista ou playlist, leva ao alto do Início e da Biblioteca.
