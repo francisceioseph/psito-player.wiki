@@ -20,4 +20,4 @@ Fechar a janela encerra o player e para a música.
 - **Relatar um problema no GitHub:** o botão com o bug abre as [issues](https://github.com/francisceioseph/psito-player/issues) no navegador.
 - **Inspiração do design:** [Spotify Redesign](https://www.figma.com/community/file/1376999463181735262/spotify-redesign) e [Apple Music Redesign](https://www.figma.com/community/file/1622299389536274468), de Juxtopposed, no Figma.
 - **Licenças:** cada biblioteca com a licença dela e, depois, os **Textos completos das licenças**.
-- **Suporte:** abrir a pasta de dados ou copiar as informações que ajudam a relatar um problema.
+- **Suporte:** abrir a pasta de dados ou copiar as informações que ajudam a relatar um problema. **Registrar logs** vem desligado: ligue para investigar um problema. Os logs incluem nomes de músicas e caminhos, e ficam só neste computador.

@@ -20,4 +20,4 @@ Closing the window quits the player and stops the music.
 - **Report a problem on GitHub:** the button with the bug opens the [issues](https://github.com/francisceioseph/psito-player/issues) in the browser.
 - **Design inspiration:** [Spotify Redesign](https://www.figma.com/community/file/1376999463181735262/spotify-redesign) and [Apple Music Redesign](https://www.figma.com/community/file/1622299389536274468), by Juxtopposed, on Figma.
 - **Licenses:** each library with its license, then **Full license texts** for the complete texts.
-- **Support:** open the data folder, or copy the information that helps with a problem report.
+- **Support:** open the data folder, or copy the information that helps with a problem report. **Write logs** is off by default: turn it on to investigate a problem. The logs include song names and paths, and stay on this computer.

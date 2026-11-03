@@ -2,6 +2,22 @@
 
 ## Instalar
 
+### Pelo repositório APT
+
+No Debian 13 ou mais novo, no Ubuntu 24.04 ou mais novo, ou no Mint 22 ou mais novo. Ele atualiza junto com o sistema, e você não precisa do Flutter:
+
+```bash
+sudo mkdir -p /etc/apt/keyrings
+curl -fsSL https://francisceioseph.github.io/psito-player/psito-player.asc | sudo tee /etc/apt/keyrings/psito-player.asc >/dev/null
+printf 'Types: deb\nURIs: https://francisceioseph.github.io/psito-player\nSuites: stable\nComponents: main\nSigned-By: /etc/apt/keyrings/psito-player.asc\n' | sudo tee /etc/apt/sources.list.d/psito-player.sources >/dev/null
+sudo apt update
+sudo apt install psito-player
+```
+
+A [página do projeto](https://francisceioseph.github.io/psito-player/) tem os mesmos comandos, com um botão para copiar.
+
+### Pelo código-fonte
+
 Você precisa do Flutter 3.47 e das bibliotecas do sistema. No Debian, Ubuntu ou Mint:
 
 ```bash
