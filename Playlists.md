@@ -7,6 +7,7 @@
 - **Add to playlist**, in the menu of any song, album, artist or playlist, works from anywhere.
 - Drag the handle to reorder, or use **Move up** and **Move down** in the menu.
 - **Shuffle the order** and **Remove duplicates**, in the playlist menu, change the list, and the notice that appears has **Undo**.
+- **Cover:** comes from the playlist's albums, one or a grid of up to four. The image icon in the cover's corner, or **Choose cover** in the menu, uses a picture of your own, and **Remove cover** goes back to the albums' covers.
 
 ## Automatic
 

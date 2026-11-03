@@ -7,6 +7,7 @@
 - **Adicionar à playlist**, no menu de qualquer música, álbum, artista ou playlist, funciona de qualquer lugar.
 - Arraste a alça para reordenar, ou use **Mover para cima** e **Mover para baixo** no menu.
 - **Embaralhar a ordem** e **Remover duplicadas**, no menu da playlist, mudam a lista, e o aviso que aparece traz **Desfazer**.
+- **Capa:** vem dos álbuns da playlist, uma ou uma grade com até quatro. O ícone de imagem no canto da capa, ou **Escolher capa** no menu, usa uma imagem sua, e **Remover capa** volta para as dos álbuns.
 
 ## Automáticas
 
