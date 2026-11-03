@@ -1,0 +1,24 @@
+# Playlists
+
+## Your own
+
+- **New playlist**, on the Playlists screen, creates one.
+- **Add songs**, inside a playlist, searches the library and adds several at once.
+- **Add to playlist**, in the menu of any song, album, artist or playlist, works from anywhere.
+- Drag the handle to reorder, or use **Move up** and **Move down** in the menu.
+- **Shuffle the order** and **Remove duplicates**, in the playlist menu, change the list, and the notice that appears has **Undo**.
+
+## Automatic
+
+| Playlist | What is in it |
+|---|---|
+| Favorites | Songs with the heart |
+| Most played | The 50 you played most |
+| Recently added | The last 30 to come in |
+| Top rated | Up to 50 songs with 4 or 5 stars. Only with [star ratings](Favorites-and-star-ratings) on, and after the first such rating |
+
+## Files
+
+M3U, M3U8, XSPF and PLS can be imported and exported. Addresses on the network are left out.
+
+Playlists keep the path of each file, so they survive removing a folder and can hold files outside the library.
