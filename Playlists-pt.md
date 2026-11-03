@@ -2,8 +2,8 @@
 
 ## As suas
 
-- **Nova playlist**, na tela Playlists, cria uma.
-- **Adicionar músicas**, dentro de uma playlist, busca na biblioteca e adiciona várias de uma vez.
+- **Nova playlist**, na tela Playlists, cria uma. Digite o nome e, se quiser, já escolha as músicas: uma a uma, todas as da busca ou pastas inteiras. Marcar uma pasta também sugere o nome dela.
+- **Adicionar músicas**, dentro de uma playlist, escolhe do mesmo jeito, e a pasta deixa de fora o que já está lá.
 - **Adicionar à playlist**, no menu de qualquer música, álbum, artista ou playlist, funciona de qualquer lugar.
 - Arraste a alça para reordenar, ou use **Mover para cima** e **Mover para baixo** no menu.
 - **Embaralhar a ordem** e **Remover duplicadas**, no menu da playlist, mudam a lista, e o aviso que aparece traz **Desfazer**.
