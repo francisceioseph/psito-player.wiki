@@ -16,6 +16,15 @@ sudo apt install psito-player
 
 A [página do projeto](https://francisceioseph.github.io/psito-player/) tem os mesmos comandos, com um botão para copiar.
 
+### Pelo repositório DNF
+
+No Fedora, em x86_64 (testado no Fedora 45). Ele atualiza junto com o sistema, e a primeira instalação pede para aceitar a chave de assinatura:
+
+```bash
+sudo curl -fsSL -o /etc/yum.repos.d/psito-player.repo https://francisceioseph.github.io/psito-player/psito-player.repo
+sudo dnf install psito-player
+```
+
 ### Pelo código-fonte
 
 Você precisa do Flutter 3.47 e das bibliotecas do sistema. No Debian, Ubuntu ou Mint:

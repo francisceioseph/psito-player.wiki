@@ -12,6 +12,8 @@
 
 Os ajustes valem só dentro do player.
 
+O player segue o idioma do sistema: inglês, português, espanhol, francês, alemão, russo ou chinês simplificado. Em qualquer outro idioma, aparece em inglês.
+
 Fechar a janela encerra o player e para a música.
 
 ## Sobre

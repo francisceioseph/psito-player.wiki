@@ -12,6 +12,8 @@
 
 Settings apply only inside the player.
 
+The player follows the language of your system: English, Portuguese, Spanish, French, German, Russian or Simplified Chinese. Any other language shows English.
+
 Closing the window quits the player and stops the music.
 
 ## About
