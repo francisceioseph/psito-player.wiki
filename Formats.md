@@ -14,6 +14,8 @@
 | AAC | `.aac` | Only ID3v2, if the file has it | Counted from the frames | Yes |
 | Monkey's Audio | `.ape` | Yes (APEv2) | Yes | **Not yet:** only the header was tested |
 
+An album in a single file, with a `.cue` of the same name next to it (or a `CUESHEET` tag in a FLAC), shows up as separate tracks. Only one file per cue sheet is supported.
+
 A file whose tags cannot be read still plays, with its file name as the title.
 
 Files and folders whose names start with a dot are left out, so a drive's trash does not enter the library.

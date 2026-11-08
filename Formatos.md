@@ -14,6 +14,8 @@
 | AAC | `.aac` | Só ID3v2, se o arquivo tiver | Contada pelos quadros | Sim |
 | Monkey's Audio | `.ape` | Sim (APEv2) | Sim | **Ainda não:** só o cabeçalho foi testado |
 
+Um álbum num arquivo só, com um `.cue` de mesmo nome ao lado (ou a tag `CUESHEET` no FLAC), aparece com as faixas separadas. Só vale um arquivo por cue sheet.
+
 Um arquivo com tags ilegíveis toca mesmo assim, com o nome do arquivo como título.
 
 Arquivos e pastas com ponto no começo do nome ficam de fora, para a lixeira de um disco não entrar na biblioteca.
