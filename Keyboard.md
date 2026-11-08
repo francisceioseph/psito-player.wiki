@@ -7,6 +7,7 @@
 | Ctrl+Left, Ctrl+Right | Previous or next song |
 | M | Mute |
 | Ctrl+K | Search |
+| Ctrl+E | Edit the tags of the focused row |
 | L | Lyrics |
 | Q | Queue |
 | Tab, Shift+Tab | Move through the controls |

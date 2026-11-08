@@ -7,6 +7,7 @@
 | Ctrl+Esquerda, Ctrl+Direita | Música anterior ou próxima |
 | M | Silenciar |
 | Ctrl+K | Buscar |
+| Ctrl+E | Editar as tags da linha em foco |
 | L | Letra |
 | Q | Fila |
 | Tab, Shift+Tab | Passar pelos controles |
