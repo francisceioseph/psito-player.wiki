@@ -2,6 +2,14 @@
 
 ## Instalar
 
+### No Windows
+
+No Windows 10 versão 1809 ou mais novo, ou no Windows 11, em x64. Baixe [o instalador](https://github.com/francisceioseph/psito-player/releases/latest/download/psito-player-windows-x64-setup.exe) e abra. Ele não pede administrador.
+
+O instalador não tem certificado pago, então o SmartScreen pode avisar que o editor é desconhecido: escolha **Mais informações** e depois **Executar assim mesmo**. Para atualizar, instale a versão nova por cima da antiga. A sua biblioteca fica.
+
+O instalador põe o player em **Abrir com** nos arquivos de música. Para deixar como padrão, use **Aplicativos padrão** nas configurações do Windows.
+
 ### Pelo repositório APT
 
 No Debian 13 ou mais novo, no Ubuntu 24.04 ou mais novo, ou no Mint 22 ou mais novo. Ele atualiza junto com o sistema, e você não precisa do Flutter:
